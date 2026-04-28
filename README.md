@@ -1,5 +1,6 @@
 # <summary><strong>Hi there :wave: , I'm Mike!</strong></summary>
-Lifelong Learner, currently working as budagh kompeni.
+I'm  an Enthusiat Data Analyst and Financial & Accounting Data Specialist with 10+ years of experience in accounting, audit, and financial operations.
+Lifelong Learner, currently working as budagh kompeni. 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mike&label=Profile%20views&color=0e75b6&style=flat" alt="isrealodejobi" />
 </p>
 
@@ -18,9 +19,9 @@ Lifelong Learner, currently working as budagh kompeni.
 <p>
  
 ### <summary><strong>Let's connect!</strong></summary>
-<a href="https://twitter.com/yours">
+<a href="https://twitter.com/mikemarantika">
   <img align="left" alt="Mike's Twitter" width="20px" src="https://simpleicons.now.sh/twitter/495f7e" />
 </a>
-<a href="https://www.instagram.com/yours/">
+<a href="https://www.instagram.com/mikemarantika/">
   <img align="left" alt="Mike's Instagram" width="20px" src="https://simpleicons.now.sh/instagram/495f7e" />
 </a>
